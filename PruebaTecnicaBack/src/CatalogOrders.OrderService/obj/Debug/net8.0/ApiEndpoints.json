@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "CatalogOrders.OrderService.Controllers.OrderProcessingController",
+    "Method": "Process",
+    "RelativePath": "internal/orders/process",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "CatalogOrders.OrderService.DTOs.OrderProcessRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

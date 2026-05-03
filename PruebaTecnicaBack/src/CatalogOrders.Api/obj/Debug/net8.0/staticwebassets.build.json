@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "23dO1KgOLby4AHCx9UEZtGUfpSpfN/B8HRg5ivgH4Uk=",
+  "Source": "CatalogOrders.Api",
+  "BasePath": "_content/CatalogOrders.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "jMVCQPIFZScGlwfCPz/ziXZF3x46EeSwyC0EliY3DWc=",
+  "Source": "CatalogOrders.OrderService",
+  "BasePath": "_content/CatalogOrders.OrderService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
